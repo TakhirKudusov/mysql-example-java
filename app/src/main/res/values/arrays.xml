@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 7 элементов по варианту №6 -->
+    <string-array name="software_categories">
+        <item>Антивирус</item>
+        <item>Браузер</item>
+        <item>Графический редактор</item>
+        <item>Офисный пакет</item>
+        <item>IDE</item>
+        <item>Медиа-плеер</item>
+        <item>Архиватор</item>
+    </string-array>
+</resources>

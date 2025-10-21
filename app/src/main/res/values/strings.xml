@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SQLightVariant6</string>
+
+    <!-- Метки -->
+    <string name="label_output">Содержимое БД появится здесь…</string>
+    <string name="label_category">Категория</string>
+    <string name="label_name">Название</string>
+    <string name="label_version">Версия/год</string>
+
+    <!-- Подсказки -->
+    <string name="hint_name">Например: 7-Zip</string>
+    <string name="hint_version">Например: 23.01 или 2024</string>
+
+    <!-- Кнопки -->
+    <string name="btn_add">Добавить</string>
+    <string name="btn_show">Показать</string>
+    <string name="btn_delete">Удалить</string>
+</resources>
